@@ -1,0 +1,5 @@
+LIBRARY RestSDK_UseTest
+DESCRIPTION  'RestSDK UseTest'
+VERSION 1.0
+EXPORTS
+display @1
